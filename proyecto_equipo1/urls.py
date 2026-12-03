@@ -21,5 +21,6 @@ from horarios_web import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.pag_inicio),
-    path('inicio/', views.pag_inicio)
+    path('inicio/', views.pag_inicio),
+    path('docentes/', views.pag_docentes),
 ]

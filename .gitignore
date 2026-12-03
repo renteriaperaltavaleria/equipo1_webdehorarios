@@ -1,6 +1,6 @@
-# Python
-__pycache__/
-*.pyc
+#python 
+_pycache_/
+*-pyc
 
 #Django
 db.sqlite3
