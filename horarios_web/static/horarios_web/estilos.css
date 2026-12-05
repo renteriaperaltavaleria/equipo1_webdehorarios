@@ -98,5 +98,172 @@ footer P {
     width: 1500px;
     height: auto;
 }
+/* DISEÑO EXCLUSIVO DE DOCENTES */
 
-    
+.docentes {
+    margin: 0;
+    padding: 0;
+}
+
+/* TITULO Y DESCRIPCION */
+
+.docentes .principal {
+    background-color: #f5f3d9;
+    padding: 0;
+    margin: 0;
+}
+
+.docentes .texto {
+    background-color: #dfbd8e;
+    padding: 30px;
+    text-align: center;
+}
+
+.docentes .texto h1 {
+    font-size: 40px;
+    color: saddlebrown;
+}
+
+.docentes .texto p {
+    font-size: 18px;
+}
+
+/* FILTROS */
+
+.docentes .filtros {
+    background-color: bisque;
+    padding: 12px;
+    text-align: center;
+}
+
+.docentes .filtros select {
+    padding: 8px;
+    width: 190px;
+    margin: 5px;
+}
+
+.docentes .filtros button {
+    background-color: #b95c22;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+/* TARJETAS DE DOCENTES */
+
+.docentes .tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 15px 40px;
+}
+
+/* CADA TARJETA */
+
+.docentes .tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f5e8c8;
+    border: 2px solid #b6a078;
+    border-radius: 9px;
+    padding: 10px;
+    text-align: left;
+}
+
+/* FOTOGRAFIAS */
+
+.docentes .tarjeta img {
+    width: 65px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* NOMBRES */
+
+.docentes .tarjeta h3 {
+    color: #30251d;
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+/* INFORMACION */
+
+.docentes .tarjeta p {
+    color: #333;
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+/* PIE DE PAGINA */
+
+.docentes footer {
+    margin-top: 20px;
+}
+
+/* ADAPTACION DE PANTALLA */
+
+@media (max-width: 1000px) {
+    .docentes .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .docentes .tarjetas {
+        grid-template-columns: 1fr;
+    }
+}
+/* ORGANIZACION DE LA TARJETA */
+
+.docentes .tarjeta {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+/* INFORMACION DEL DOCENTE */
+
+.docentes .info-docente {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+/* NOMBRE DEL DOCENTE */
+
+.docentes .info-docente h3 {
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+/* DATOS DEL DOCENTE */
+
+.docentes .info-docente p {
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+/* BOTON VER HORARIO */
+
+.docentes .boton-horario {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #b95c22;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.docentes .boton-horario:hover {
+    background-color: saddlebrown;
+}
