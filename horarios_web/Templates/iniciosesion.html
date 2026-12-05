@@ -1,0 +1,56 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-escale=1.0">
+    <title>INICIO DE SESION</title>
+
+    <link rel="stylesheet" href="{% static 'horarios_web/estilos.css'%}">
+
+</head>
+<body>
+    <header>
+        <h1>INICIA SESIÓN</h1>
+    <div class="menu">
+        <a href="inicio">INICIO</a>
+        <a href="#">AVISOS</a>
+        <a href="#">HORARIOS</a>
+        <a href="docentes">DOCENTES</a>
+        <a href="#">ESTUDIANTES</a>
+        <input type="text" placeholder="Buscar">
+    </div>
+
+    </header>
+
+<form action="{%url 'iniciosesion'%}" method="POST">
+    {% csrf_token %}
+    <label>Nombre:</label>
+    <input type="text" name="nombre" placeholder="Escribe tu nombre..." required>
+    <label>Apellido Paterno:</label>
+    <input type="text" name="apellidop" placeholder="Escribe tu Apellido..." required>
+    <label>Apellido Materno:</label>
+    <input type="text" name="apellidom" placeholder="Escribe tu Apellido..." required>
+    <label>Especialidad:</label>
+    <input type="radio" name="especialidad" value="Construcción"> Construcción
+    <input type="radio" name="especialidad" value="Contabilidad"> Contabilidad
+    <input type="radio" name="especialidad" value="Programación">Programación
+    <input type="radio" name="especialidad" value="Secretariado"> Secretariado
+    <input type="radio" name="especialidad" value="soporte"> soporte
+    <label>Semestre:</label>
+    <input type="radio" name="semestre" value="1">1
+    <input type="radio" name="semestre" value="3">3
+    <input type="radio" name="semestre" value="5">5
+
+    <button type="submit">INICIAR</button>
+
+</form>
+
+    <footer>
+        <p>2026 CBTIS 148 - Todos los derechos reservados</p>
+        <p>Desarrollado para la materia de EFPEDDS</p>
+    </footer>
+</body>
+</html>
