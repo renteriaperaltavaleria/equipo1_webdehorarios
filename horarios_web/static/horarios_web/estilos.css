@@ -267,3 +267,72 @@ footer P {
 .docentes .boton-horario:hover {
     background-color: saddlebrown;
 }
+
+.horarioss{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 24px ;
+    max-width: 1200px ;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.horario1{
+    max-width: 800px;
+    margin: 0 auto;
+    height: auto;
+    display: block;
+    width: 100%;
+}
+
+.horariooo{
+    text-align: center;
+}
+
+.hortitle{
+    color:  #b6a078 ;
+    text-align: center;
+}
+
+.sesion{
+    background-color: #cdbda1 ;
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, select, textarea{
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    background-color: #dfbd8e;
+    
+}
+
+button {
+    background-color: #8b6842;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 95%;
+    cursor: pointer;
+
+}
+
+label {
+    background-color: #d6cdc7;
+}
+
+input[type="checkbox"],
+input[type="radio"]{
+    accent-color:rgb(249, 247, 243);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+.ini{
+    color: #71543d;
+    text-align: center;
+}

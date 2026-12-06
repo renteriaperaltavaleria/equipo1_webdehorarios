@@ -1,4 +1,4 @@
-from django.shortcuts import render
+from django.shortcuts import render, redirect
 
 # Create your views here.
 def pag_inicio(request):
@@ -6,6 +6,9 @@ def pag_inicio(request):
 
 def pag_docentes(request):
     return render(request, 'pag_docentes.html')
+
+def horarios(request):
+    return render(request, 'horarios.html')
 
 def iniciosesion(request):
     if request.method=="POST":
@@ -21,4 +24,6 @@ def iniciosesion(request):
         print("Apellido Materno:", apellidom)
         print("Especialidad: ", especialidad)
         print("Semestre: ", semestre)
+
+        return redirect('/inicio/')
     return render(request, 'iniciosesion.html')

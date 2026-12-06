@@ -11,38 +11,29 @@
     <link rel="stylesheet" href="{% static 'horarios_web/estilos.css'%}">
 
 </head>
-<body>
-    <header>
-        <h1>INICIA SESIÓN</h1>
-    <div class="menu">
-        <a href="inicio">INICIO</a>
-        <a href="#">AVISOS</a>
-        <a href="#">HORARIOS</a>
-        <a href="docentes">DOCENTES</a>
-        <a href="#">ESTUDIANTES</a>
-        <input type="text" placeholder="Buscar">
-    </div>
-
     </header>
+    <h1 class="ini">
+        INICIA SESIÓN
+    </h1>
 
-<form action="{%url 'iniciosesion'%}" method="POST">
+<form action="{%url 'iniciosesion'%}" method="POST" class="sesion">
     {% csrf_token %}
     <label>Nombre:</label>
     <input type="text" name="nombre" placeholder="Escribe tu nombre..." required>
     <label>Apellido Paterno:</label>
     <input type="text" name="apellidop" placeholder="Escribe tu Apellido..." required>
     <label>Apellido Materno:</label>
-    <input type="text" name="apellidom" placeholder="Escribe tu Apellido..." required>
-    <label>Especialidad:</label>
-    <input type="radio" name="especialidad" value="Construcción"> Construcción
-    <input type="radio" name="especialidad" value="Contabilidad"> Contabilidad
-    <input type="radio" name="especialidad" value="Programación">Programación
-    <input type="radio" name="especialidad" value="Secretariado"> Secretariado
-    <input type="radio" name="especialidad" value="soporte"> soporte
-    <label>Semestre:</label>
-    <input type="radio" name="semestre" value="1">1
-    <input type="radio" name="semestre" value="3">3
-    <input type="radio" name="semestre" value="5">5
+    <input type="text" name="apellidom" placeholder="Escribe tu Apellido..." required><br>
+    <label>Especialidad:</label><br>
+    <input type="radio" name="especialidad" value="Construcción"> Construcción<br>
+    <input type="radio" name="especialidad" value="Contabilidad"> Contabilidad<br>
+    <input type="radio" name="especialidad" value="Programación">Programación<br>
+    <input type="radio" name="especialidad" value="Secretariado"> Secretariado<br>
+    <input type="radio" name="especialidad" value="soporte"> soporte<br>
+    <label>Semestre:</label><br>
+    <input type="radio" name="semestre" value="1">1<br>
+    <input type="radio" name="semestre" value="3">3<br>
+    <input type="radio" name="semestre" value="5">5<br>
 
     <button type="submit">INICIAR</button>
 
