@@ -336,3 +336,26 @@ input[type="radio"]{
     color: #71543d;
     text-align: center;
 }
+
+.not{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 24px ;
+    max-width: 1200px ;
+    margin: 0 auto;
+    padding: 16px; 
+}
+
+.boton{
+        background-color: #e2b88b;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 95%;
+    cursor: pointer;
+}
+
+.titulo{
+    text-align: center;
+    
+}

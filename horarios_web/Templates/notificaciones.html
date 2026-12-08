@@ -1,13 +1,14 @@
-<!DOCTYPE html>
-<html lang="es">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">}
-  
-<head>
-  <title>Notificaciones - CBTIS 148</title>
-<body>
+{% load static %}
 
-  <h1 class="titulo">CBTIS 148</h1>
+<!DOCTYPE html>
+<html>
+<head>
+    <title ">NOTIFICACIONES</title>
+    <link rel="stylesheet" href="{% static 'horarios_web/estilos.css'%}">
+</head>
+<body >
+
+  <h1 class="titulo" >CBTIS 148 </h1>
 
       <div class="menu">
         <a href="/inicio/">INICIO</a>
@@ -16,11 +17,13 @@
         <a href="/docentes/">DOCENTES</a>
         <a href="/alumnos/">ESTUDIANTES</a>
     </div>
-
+  
+<div class="horario1">
+<div class="not">
   <section class="hero">
     <h2>NOTIFICACIONES</h2>
     <p>Aquí puedes consultar tus mensajes y recordatorios más recientes del plantel.</p>
-    <div class="botones">
+    <div class="boton" >
       <a href="#">TODAS</a>
       <a href="#">NO LEÍDAS</a>
       <a href="#">LEÍDAS</a>
@@ -46,6 +49,8 @@
       <span>Ayer</span>
     </article>
   </section>
+</div>
+</div>
 
 </body>
 </html>
