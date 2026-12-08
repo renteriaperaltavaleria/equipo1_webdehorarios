@@ -10,6 +10,9 @@ def pag_docentes(request):
 def horarios(request):
     return render(request, 'horarios.html')
 
+def pag_alumnos(request):
+    return render(request, 'pag_alumnos.html')
+
 def iniciosesion(request):
     if request.method=="POST":
         nombre = request.POST.get("nombre")

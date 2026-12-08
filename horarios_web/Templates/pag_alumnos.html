@@ -1,0 +1,256 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ALUMNOS</title>
+    <link rel="stylesheet" href="{% static 'horarios_web/estilos.css'%}">
+</head>
+
+<body class="docentes"></body>
+    <h2>CBTIS 148</h2>
+
+    <div class="menu">
+        <a href="inicio">INICIO</a>
+        <a href="#">AVISOS</a>
+        <a href="/horarios/">HORARIOS</a>
+        <a href="/docentes/">DOCENTES</a>
+        <a href="/alumnos/">ALUMNOS</a>
+        <input type="text" placeholder="Buscar">
+    </div>
+
+
+    <br>
+    <div class="principal">
+
+        <div class="texto">
+            <h1>ALUMNOS</h1>
+
+    <p>Consulta aquí la información de grupos, tutores y trámites escolares.</p>
+    </div>
+
+  <div class="filtros">
+    <b>Turno:</b>
+    <select>
+      <option>Matutino</option>
+      <option>Vespertino</option>
+    </select>
+
+    <b>Especialidad:</b>
+    <select>
+      <option>Programación</option>
+      <option>Contabilidad1</option>
+      <option>Contabilidad2</option>
+      <option>Secretariado</option>
+      <option>Construcción</option>
+      <option>Soporte</option>
+    </select>
+
+    <b>Semestre:</b>
+    <select>
+      <option>1°</option>
+      <option>3°</option>
+      <option>5°</option>
+
+    </select>
+    <button>Filtrar</button>
+  </div>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img src="docentes.jpg" alt="">
+      <h3>5° E Programación</h3>
+      <p>Programación 5, Física II</p>
+      <p>Aula 10 / CC1</p>
+      <p>Turno: Matutino | 20 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="{% static 'horarios_web/docente.png' %}" alt="">
+      <h3>3° E Programación</h3>
+      <p>Programación, Base de Datos</p>
+      <p>CC2</p>
+      <p>Turno: Matutino | 20 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docentes.jpg" alt="">
+      <h3>1 E° Programación</h3>
+      <p>Matemáticas</p>
+      <p>Aula 15</p>
+      <p>Turno: Matutino | 18 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>5° B Contabilidad1</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>3° B Contabilidad1</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+<div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>1° B Contabilidad1</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+<div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>5° C Contabilidad2</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>3° C Contabilidad2</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>1° C Contabilidad2</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>5° D Secretariado</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>3° D Secretariado</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>1° D Secretariado</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+      <br>
+    </div>
+
+    <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>5° A Construcción</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+    </div>
+
+     <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>3° A Construcción</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+    </div>
+
+     <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>1° A Construcción</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+    </div>
+
+     <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>5° F Soporte</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+    </div>
+
+     <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>3° F Soporte</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+    </div>
+
+     <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>1° F Soporte</h3>
+      <p>Inglés</p>
+      <p>Aula 11</p>
+      <p>Turno: Matutino | 22 Horas</p>
+      <a href="#" class="boton-horario">VER HORARIO</a>
+    </div>
+
+     <div class="tarjeta">
+      <img src="docente.jpg" alt="">
+      <h3>SERVICIOS ESCOLARES</h3>
+      <p>Becas: Info. y Fechas</p>
+      <p>Trámites: Constancias, Historial</p>
+      <p>Reglamento: Descargar PDF</p>
+      <a href="#" class="boton-horario">VER MÁS SERVICIOS</a>
+    </div>
+  </div>
+
+</body>
+
+</html>
+
+</body>
+
+    <footer>
+        <p>2026 CBTIS 148 - Todos los derechos reservados</p>
+        <p>Desarrollado para la materia de EFPEDDS</p>
+    </footer>
+</body>
+</html>
