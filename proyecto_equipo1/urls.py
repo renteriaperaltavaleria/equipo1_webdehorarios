@@ -25,11 +25,7 @@ urlpatterns = [
     path('inicio/', views.pag_inicio),
     path('docentes/', views.pag_docentes),
     path('horarios/', views.horarios),
-<<<<<<< HEAD
     path('notificaciones/', views.notificaciones),
-=======
     path('alumnos/', views.pag_alumnos),
-
->>>>>>> d209b1a2a2ad0ecd992098b481276fc89a06d557
 
 ]
